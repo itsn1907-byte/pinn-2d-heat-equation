@@ -62,3 +62,7 @@ Outputs (CSV files, trained model `PINN.pth`, figures) are written to `./result_
 ## Requirements
 
 Python 3.9+, PyTorch, NumPy, SciPy, pandas, Matplotlib. `plots.py` additionally needs TensorFlow.
+
+## Acknowledgements
+
+This project was inspired by and builds on [**PINN-examples**](https://github.com/GuangdaJi/PINN-examples) by [Guangda Ji](https://github.com/GuangdaJi), in particular its [`continuous_time_solver-heat_transfer`](https://github.com/GuangdaJi/PINN-examples/tree/master/continuous_time_solver-heat_transfer) example. The structure of `net_2d.py`, `model_2d.py`, `train_2d.py` and `numerical_solve_2d.py` follows that example's `net.py`, `model.py`, `train.py` and `numerical_solve.py`. This repository extends it to the two-dimensional heat equation with periodic boundaries in x and y, Softplus activations, and an error-vs-wall-clock comparison between the PINN and the finite-difference solver.
